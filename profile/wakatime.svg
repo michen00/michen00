@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="235.89449999999997"
+            width="235.94100000000003"
             height="8"
             fill="#083fa1"
           />
@@ -146,7 +146,7 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="235.89449999999997"
+            x="235.94100000000003"
             y="0"
             width="64.12349999999999"
             height="8"
@@ -156,7 +156,7 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="300.018"
+            x="300.0645"
             y="0"
             width="42.035999999999994"
             height="8"
@@ -166,9 +166,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="342.054"
+            x="342.1005"
             y="0"
-            width="38.595000000000006"
+            width="38.5485"
             height="8"
             fill="#cb171e"
           />
@@ -478,7 +478,7 @@
     <g transform="translate(230, 50)">
       <circle cx="5" cy="6" r="5" fill="#cb171e" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        YAML - 134 hrs 40 mins
+        YAML - 134 hrs 26 mins
       </text>
     </g>
   
@@ -541,7 +541,7 @@
     <g transform="translate(25, 175)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Git - 7 hrs 12 mins
+        Git - 7 hrs 9 mins
       </text>
     </g>
   
